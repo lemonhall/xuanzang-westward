@@ -60,3 +60,7 @@
 - 策划：[PRD-0001](docs/prd/PRD-0001-xuanzang-westward.md)（七关结构、苦难机制、文斗、打击感数值）
 - 美术：[ART-BIBLE](docs/art/ART-BIBLE.md)｜音频：[AUDIO-DESIGN](docs/audio/AUDIO-DESIGN.md)
 - 计划：[v1-index](docs/plan/v1-index.md)｜变更：[ECN-0001](docs/ecn/ECN-0001-art-consistency-route.md)
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
